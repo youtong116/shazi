@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘乔瑞 · 个人名片</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+        body{
+            min-height:100vh;
+            background:linear-gradient(160deg,#fff7d6 0%,#ffe3ec 50%,#d6f0ff 100%);
+            overflow-x:hidden;
+            padding:40px 16px;
+        }
+        /* 漂浮小动物和飞机 */
+        .float{position:fixed;font-size:2rem;opacity:.7;animation:float 6s ease-in-out infinite;z-index:0}
+        .f1{top:8%;left:6%}
+        .f2{top:15%;right:8%;animation-delay:1s}
+        .f3{bottom:12%;left:10%;animation-delay:2s}
+        .f4{bottom:18%;right:6%;animation-delay:.5s}
+        .f5{top:45%;left:2%;animation-delay:1.5s}
+        .f6{top:50%;right:3%;animation-delay:2.5s}
+        @keyframes float{
+            0%,100%{transform:translateY(0) rotate(0deg)}
+            50%{transform:translateY(-18px) rotate(8deg)}
+        }
+        .plane{position:fixed;top:30%;right:-60px;font-size:2.4rem;animation:fly 10s linear infinite;z-index:0}
+        @keyframes fly{
+            0%{transform:translateX(0)}
+            100%{transform:translateX(-110vw)}
+        }
+
+        .card{
+            position:relative;z-index:1;
+            max-width:560px;margin:0 auto;
+            background:#fff;border-radius:30px;
+            box-shadow:0 10px 30px rgba(255,150,180,.25);
+            border:4px dashed #ffb7c9;
+            overflow:hidden;
+        }
+        .banner{
+            height:130px;
+            background:linear-gradient(135deg,#ff9a9e,#fecfef,#a1c4fd);
+            position:relative;
+            display:flex;align-items:center;justify-content:center;
+        }
+        .avatar{
+            width:120px;height:120px;border-radius:50%;
+            border:5px solid #fff;object-fit:cover;
+            background:#ffe9f0;
+            display:flex;align-items:center;justify-content:center;
+            font-size:3.5rem;
+            margin-top:60px;
+            box-shadow:0 4px 14px rgba(0,0,0,.15);
+        }
+        .content{padding:34px 28px 30px;text-align:center}
+        h1{
+            font-size:2rem;color:#ff6b9d;letter-spacing:4px;margin-bottom:6px;
+        }
+        .slogan{color:#888;font-size:.95rem;margin-bottom:24px}
+
+        .bubble{
+            background:#fff4f8;border-radius:20px;
+            padding:18px 20px;margin-bottom:18px;text-align:left;
+            border:2px solid #ffd6e3;position:relative;
+        }
+        .bubble .head{
+            display:flex;align-items:center;gap:8px;
+            font-weight:bold;color:#ff6b9d;margin-bottom:8px;
+        }
+        .bubble p{color:#444;line-height:1.8}
+        .tag-list{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:6px}
+        .tag{
+            background:linear-gradient(135deg,#ffe9a8,#ffd3a5);
+            color:#b45309;padding:8px 16px;border-radius:20px;font-size:.95rem;
+        }
+        .animals{font-size:1.4rem;margin-top:4px}
+
+        /* 卡通坦克 */
+        .tank{margin:10px auto 0;width:120px;text-align:center;font-size:2.2rem}
+        .tank-body{
+            width:110px;height:46px;background:#7fb069;border-radius:12px;
+            margin:0 auto;position:relative;
+        }
+        .tank-top{
+            width:60px;height:24px;background:#689a55;border-radius:10px;
+            margin:0 auto;position:relative;top:6px;
+        }
+        .tank-barrel{
+            position:absolute;left:100%;top:8px;width:40px;height:8px;
+            background:#689a55;border-radius:4px;
+        }
+        .wheels{display:flex;justify-content:center;gap:6px;margin-top:-6px}
+        .wheel{width:16px;height:16px;background:#444;border-radius:50%;border:3px solid #999}
+
+        footer{text-align:center;color:#999;font-size:.85rem;margin-top:20px}
+    </style>
+</head>
+<body>
+    <!-- 漂浮元素 -->
+    <span class="float f1">🐶</span>
+    <span class="float f2">🐱</span>
+    <span class="float f3">🐰</span>
+    <span class="float f4">🦊</span>
+    <span class="float f5">🐻</span>
+    <span class="float f6">🐼</span>
+    <span class="plane">✈️</span>
+
+    <div class="card">
+        <div class="banner">
+            <div class="avatar">🧒</div>
+        </div>
+        <div class="content">
+            <h1>刘乔瑞</h1>
+            <p class="slogan">✨ 童真可爱 · 快乐至上 ✨</p >
+
+            <div class="bubble">
+                <div class="head">🙋 个人简介</div>
+                <p>大傻子</p >
+            </div>
+
+            <div class="bubble">
+                <div class="head">🎈 爱好</div>
+                <div class="tag-list">
+                    <span class="tag">挖鼻屎</span>
+                </div>
+            </div>
+
+            <div class="bubble">
+                <div class="head">🐾 我的小伙伴</div>
+                <p class="animals">🐶 🐱 🐰 🦊 🐻 🐼</p >
+            </div>
+
+            <div class="bubble">
+                <div class="head">✈️ 最爱玩具</div>
+                <p class="animals">✈️ 🚁 🚀</p >
+                <!-- 卡通坦克 -->
+                <div class="tank">
+                    <div class="tank-top"><div class="tank-barrel"></div></div>
+                    <div class="tank-body"></div>
+                    <div class="wheels">
+                        <div class="wheel"></div><div class="wheel"></div>
+                        <div class="wheel"></div><div class="wheel"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>© 2026 刘乔瑞 · 快乐小天地</footer>
+</body>
+</html>
